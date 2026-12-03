@@ -177,7 +177,7 @@
   enddate: "2026-12-22"
   hinweis: "Für diesen Kurgang sind nur noch Zimmer für Mütter frei, die mit 1 Kind anreisen. Bewilligung muss vorliegen!"
   ausgebucht: "Ja"
-  sichtbar: "Ja"
+  sichtbar: "Nein"
   kindermin: "1"
   kindermax: "1"
 
